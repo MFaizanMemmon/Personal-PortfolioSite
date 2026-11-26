@@ -61,7 +61,7 @@ const About = () => {
     <section
       id="about"
       onPointerMove={handlePointerMove}
-      className="about-section relative overflow-hidden px-6 py-24 md:px-20 md:py-28"
+      className="about-section relative overflow-hidden px-6 py-16 md:px-20 md:py-20"
     >
       <div className="about-spotlight" aria-hidden="true" />
       <div className="about-orb about-orb-one" aria-hidden="true" />
@@ -73,11 +73,11 @@ const About = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.7 }}
-          className="about-heading mb-14 md:mb-20"
+          className="about-heading mb-8 md:mb-12"
         >
           <div className="section-kicker"><span /> My story</div>
           <h2>Turning business ideas into <em>working software.</em></h2>
-          <p>3+ years of learning, building, and solving real operational problems.</p>
+          <p>4+ years building and supporting real operational software.</p>
         </motion.div>
 
         <div className="about-intro-grid">
@@ -92,15 +92,14 @@ const About = () => {
             <h3>A developer who understands the business behind the code.</h3>
             <p>
               I am Muhammad Faizan, a Full Stack <strong>.NET Developer</strong> based in Sindh,
-              Pakistan, with 3+ years of experience building ERP, POS, inventory, accounting and
-              enterprise web applications. I have worked with Tech Resources, BMC Solution,
-              Appsxone Solution and Intrapreneur, while also developing my own professional
-              products.
+              Pakistan, with 4+ years of experience building ERP, POS, inventory, accounting and
+              enterprise web applications for Tech Resources, Intrapreneur, Appsxone Solution
+              and BMC Solution.
             </p>
             <p>
-              I specialize in ASP.NET Core, Web APIs, Angular, Blazor, and React / Next.js, backed
-              by strong experience in finance, accounting systems, and business automation. I work
-              remotely with businesses across Pakistan, including Hyderabad and Karachi.
+              I work mainly with ASP.NET Core, Web APIs, Angular, Blazor and React / Next.js, with a
+              focus on finance, accounting and business automation. I work remotely with
+              businesses across Pakistan.
             </p>
             <div className="about-principle">
               <FiLayers />
@@ -132,7 +131,7 @@ const About = () => {
               <div className="portrait-sheen" aria-hidden="true" />
             </div>
             <div className="experience-stamp">
-              <strong>3+</strong>
+              <strong>4+</strong>
               <span>Years of<br />experience</span>
             </div>
             <div className="location-chip"><span /> {site.location}</div>

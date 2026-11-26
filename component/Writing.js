@@ -8,7 +8,7 @@ export default function Writing() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section id="writing" className="writing-section relative overflow-hidden px-6 py-24 md:px-20 md:py-28">
+    <section id="writing" className="writing-section relative overflow-hidden px-6 py-16 md:px-20 md:py-20">
       <div className="writing-orb" aria-hidden="true" />
       <div className="relative z-10 mx-auto max-w-7xl">
         <div className="writing-layout">

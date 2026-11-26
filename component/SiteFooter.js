@@ -19,7 +19,6 @@ export default function SiteFooter() {
             <span>Portfolio</span>
             <Link href="/#about">About</Link>
             <Link href="/#projects">Selected work</Link>
-            <Link href="/#engineering">Engineering</Link>
             <Link href="/services">Services</Link>
           </div>
           <div>

@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion, useReducedMotion } from 'framer-motion';
-import { FiArrowUpRight, FiCheck } from 'react-icons/fi';
+import { FiArrowUpRight, FiCheck, FiShield } from 'react-icons/fi';
 import { experience } from '@/data/site';
 
 export default function Experience() {
@@ -68,7 +68,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="experience-section relative overflow-hidden px-6 py-24 md:px-20 md:py-28"
+      className="experience-section relative overflow-hidden px-6 py-16 md:px-20 md:py-20"
     >
       <div className="experience-orb experience-orb-one" aria-hidden="true" />
       <div className="experience-orb experience-orb-two" aria-hidden="true" />
@@ -84,8 +84,8 @@ export default function Experience() {
           <div className="experience-title-row">
             <h2>A track record built around <em>business systems.</em></h2>
             <p>
-              Roles reflect my resume, project record and current engagement. Where exact month
-              ranges were not recorded, the duration is shown rather than inventing dates.
+              Roles from my resume and current engagement. Where exact dates were not recorded,
+              the duration is shown instead.
             </p>
           </div>
         </motion.div>
@@ -141,6 +141,9 @@ export default function Experience() {
                       </div>
                     </div>
                     <p>{role.summary}</p>
+                    <span className="experience-verify">
+                      <FiShield aria-hidden="true" /> Verification Available on Request
+                    </span>
                     <ul>
                       {role.highlights.map((highlight) => (
                         <li key={highlight}><FiCheck aria-hidden="true" /> {highlight}</li>
@@ -161,7 +164,7 @@ export default function Experience() {
         >
           <div>
             <span>Next step</span>
-            <h3>Looking for someone who can own the transaction, not just the ticket?</h3>
+            <h3>Need a developer who owns the workflow end to end?</h3>
           </div>
           <Link href="/#contact" className="experience-cta-button">
             Start a conversation

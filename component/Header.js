@@ -118,10 +118,8 @@ const Header = () => {
           </motion.h2>
 
           <motion.p variants={reveal} transition={{ duration: 0.7, ease }} className="hero-description">
-            I am a full stack .NET developer from Sindh, Pakistan, with 3+ years of experience
-            across Tech Resources, BMC Solution, Appsxone Solution, Intrapreneur and independent
-            client projects. I build ERP, POS and business software with C#, ASP.NET Core and SQL
-            Server.
+            Full stack .NET developer from Sindh, Pakistan, with 4+ years of experience
+            building ERP, POS and business software with C#, ASP.NET Core and SQL Server.
           </motion.p>
 
           <motion.div variants={reveal} transition={{ duration: 0.7, ease }} className="hero-actions">

@@ -43,7 +43,6 @@ export const navigation = [
   { label: "Experience", href: "/#experience", section: "experience" },
   { label: "Skills", href: "/#skills", section: "skills" },
   { label: "Projects", href: "/#projects", section: "projects" },
-  { label: "Engineering", href: "/#engineering", section: "engineering" },
   { label: "Writing", href: "/#writing", section: "writing" },
   { label: "Services", href: "/#services", section: "services" },
   { label: "Contact", href: "/#contact", section: "contact" },
@@ -280,71 +279,10 @@ export const services = [
   },
 ];
 
-export const engineeringPractices = [
-  {
-    number: "01",
-    title: "Understand the workflow first",
-    status: "Production practice",
-    description:
-      "I start with the transaction: who creates it, what it changes, who approves it, and which report depends on it. The data model follows the business rules, not the other way around.",
-  },
-  {
-    number: "02",
-    title: "Model data for reconciliation",
-    status: "Production practice",
-    description:
-      "Financial and inventory records need a clear source of truth. I design around document numbers, posting dates, ledgers and stock movements so totals can be traced back to their transactions.",
-  },
-  {
-    number: "03",
-    title: "Keep application layers honest",
-    status: "Production practice",
-    description:
-      "MVC views, application logic and data access stay separated so a reporting change does not quietly alter a transaction rule. Stored procedures handle set-based work where they are the right tool.",
-  },
-  {
-    number: "04",
-    title: "Design permissions as a feature",
-    status: "Production practice",
-    description:
-      "Roles are part of the workflow, not an afterthought. Branch access, module permissions and approval boundaries shape both the navigation and the queries behind it.",
-  },
-  {
-    number: "05",
-    title: "Build for the person at the counter",
-    status: "Production practice",
-    description:
-      "Business software is used under time pressure. Clear defaults, keyboard-friendly entry, printable documents and useful validation matter more than decorative UI.",
-  },
-  {
-    number: "06",
-    title: "Stay involved through deployment",
-    status: "Production practice",
-    description:
-      "A build is not finished at compile time. I work through database deployment, IIS/Windows Server hosting, backups, permissions and the first real support issues.",
-  },
-];
-
 export const learningNow = [
   "Entity Framework Core in production-style projects",
   "WPF and MVVM for richer desktop interfaces",
   "Automated testing for .NET business applications",
-];
-
-export const engineeringContext = [
-  "ASP.NET Core MVC with Razor views",
-  "SQL Server schema and stored procedures",
-  "ADO.NET data access for transactional screens",
-  "IIS / Windows Server deployment and support",
-];
-
-export const engineeringProcess = [
-  { step: "01", title: "Requirements", detail: "Map the document and approval flow" },
-  { step: "02", title: "Domain model", detail: "Define entities, states and business rules" },
-  { step: "03", title: "SQL database", detail: "Tables, keys, stored procedures and constraints" },
-  { step: "04", title: "Application", detail: "C# services, MVC/API endpoints and validation" },
-  { step: "05", title: "Interface", detail: "Fast entry screens, grids and printable documents" },
-  { step: "06", title: "Reports", detail: "Ledgers, stock summaries and reconciliation" },
 ];
 
 export const writingTopics = [

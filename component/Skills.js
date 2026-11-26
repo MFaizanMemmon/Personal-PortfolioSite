@@ -70,7 +70,7 @@ export default function Skills() {
     <section
       id="skills"
       onPointerMove={handlePointerMove}
-      className="skills-section relative overflow-hidden px-6 py-24 md:px-20 md:py-28"
+      className="skills-section relative overflow-hidden px-6 py-16 md:px-20 md:py-20"
     >
       <div className="skills-spotlight" aria-hidden="true" />
       <div className="skills-grid-bg" aria-hidden="true" />

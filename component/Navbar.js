@@ -13,15 +13,14 @@ const links = [
   { label: 'Experience', id: 'experience' },
   { label: 'Skills', id: 'skills' },
   { label: 'Projects', id: 'projects' },
-  { label: 'Engineering', id: 'engineering' },
   { label: 'Services', id: 'services' },
   { label: 'Contact', id: 'contact' },
 ];
 
 const mobileLinks = [
-  ...links.slice(0, 7),
+  ...links.slice(0, 6),
   { label: 'Writing', id: 'writing' },
-  links[7],
+  ...links.slice(6),
 ];
 
 export default function Navbar() {

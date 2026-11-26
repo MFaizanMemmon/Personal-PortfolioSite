@@ -22,7 +22,7 @@ export default function Project() {
     <section
       id="projects"
       onPointerMove={handlePointerMove}
-      className="projects-section relative overflow-hidden px-6 py-24 md:px-20 md:py-28"
+      className="projects-section relative overflow-hidden px-6 py-16 md:px-20 md:py-20"
     >
       <div className="projects-spotlight" aria-hidden="true" />
       <div className="projects-orb projects-orb-one" aria-hidden="true" />

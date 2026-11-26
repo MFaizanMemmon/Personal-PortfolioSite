@@ -49,7 +49,7 @@ export default function Services() {
     <section
       id="services"
       onPointerMove={handlePointerMove}
-      className="services-section relative overflow-hidden px-6 py-24 md:px-20 md:py-28"
+      className="services-section relative overflow-hidden px-6 py-16 md:px-20 md:py-20"
     >
       <div className="services-spotlight" aria-hidden="true" />
       <div className="services-shape services-shape-one" aria-hidden="true" />

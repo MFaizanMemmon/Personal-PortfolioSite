@@ -12,7 +12,6 @@ const links = [
   'Experience',
   'Skills',
   'Projects',
-  'Engineering',
   'Writing',
   'Services',
   'Contact',

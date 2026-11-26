@@ -130,7 +130,7 @@ export default function RootLayout({ children }) {
         image: `${site.url}/assets/FaizanDpNew.jpg`,
         jobTitle: "Full Stack .NET Developer",
         description:
-          "Full stack .NET developer in Sindh, Pakistan with 3+ years of experience building ERP, POS, inventory, accounting, desktop and web applications, working with businesses across Pakistan including Hyderabad and Karachi.",
+          "Full stack .NET developer in Sindh, Pakistan with 4+ years of experience building ERP, POS, inventory, accounting, desktop and web applications, working with businesses across Pakistan including Hyderabad and Karachi.",
         email: `mailto:${site.email}`,
         telephone: site.phone,
         address: {
@@ -198,7 +198,7 @@ export default function RootLayout({ children }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className={`${outfit.variable} ${ovo.variable} antialiased`}>
+      <body className={`${outfit.variable} ${ovo.variable} antialiased`} suppressHydrationWarning>
         <MotionProvider>
           <a className="skip-link" href="#main-content">
             Skip to content
